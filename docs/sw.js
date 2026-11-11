@@ -1,5 +1,5 @@
 /* Service worker: praca offline (aplikacja i czcionki) */
-var VERSION = '03ad2a7541';
+var VERSION = 'd621e5c5e9';
 var CORE = 'it-core-' + VERSION;
 var FONTS = 'it-fonts-v1';
 var ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
