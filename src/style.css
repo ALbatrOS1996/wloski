@@ -465,3 +465,6 @@ a { color: var(--primary-d); }
 .sc-pl { color: #6f5f50; font-size: 1.1rem; margin: 0 0 1em; }
 .bigpl { font-size: 1.25rem; font-weight: 800; }
 .chatlog .bub.r0 { border-color: var(--line2); }
+
+.nolisten { margin-top: 12px; }
+.sessbar .nolchip { flex: none; font-size: .8rem; padding: 4px 10px; white-space: nowrap; }
